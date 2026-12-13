@@ -1,22 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mini GPT From Scratch</title>
-<meta name="description" content="A small GPT written from scratch: BPE tokenizer, causal self-attention, training and sampling.">
+<title>Mini GPT From Scratch · Khushal Narsaria</title>
+<meta name="description" content="A small decoder-only transformer built from first principles in PyTorch. Tokenize, inspect attention and generate text live in the browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
   <header class="top">
-    <div><h1>Mini GPT From Scratch</h1><p class="lede" id="lede">Loading…</p></div>
-    <div class="actions"><button class="ghost" type="button" id="theme">Dark mode</button>
-      <a class="ghost" href="https://github.com/Khushal-Narsaria/Mini-GPT-From-Scratch">Source on GitHub</a></div>
+    <div><p class="kicker"><span class="dot" aria-hidden="true"></span>model online · runs client-side</p><h1>mini-gpt<span class="cursor" aria-hidden="true">_</span></h1><p class="lede" id="lede">Loading…</p></div>
+    <div class="actions"><button class="ghost" type="button" id="theme">Light mode</button>
+      <a class="ghost" href="https://github.com/Khushal-Narsaria/Mini-GPT-From-Scratch">View source</a></div>
   </header>
   <main id="main"></main>
   <footer class="foot" id="foot"></footer>
 </div>
+<script src="gpt.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
